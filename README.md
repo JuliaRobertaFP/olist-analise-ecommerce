@@ -4,7 +4,7 @@ Análise exploratória do e-commerce da Olist, com foco em desempenho comercial,
 
 ![Dashboard Power BI](images/dashboard.png)
 
-📄 [Apresentação (PDF)](apresentacao/apresentacao-olist.pdf) · 🎥 [Apresentação em vídeo](apresentacao/apresentacao-olist.mp4) · 📊 [Baixar o arquivo .pbix](https://github.com/JuliaRobertaFP/olist-analise-ecommerce/releases/latest)
+🔗 [Abrir o dashboard interativo](https://app.powerbi.com/view?r=eyJrIjoiM2JiYjJkZDItYzNjMS00YTY1LTkwMDctNjMzNjQ2ZTI5OTA5IiwidCI6IjZmMmVlYTM5LWY3ZjgtNDJlZi04Y2RmLWU0NWYyZDlhOWMzZCJ9) · 📄 [Apresentação (PDF)](apresentacao/apresentacao-olist.pdf) · 🎥 [Apresentação em vídeo](apresentacao/apresentacao-olist.mp4) · 📊 [Baixar o arquivo .pbix](https://github.com/JuliaRobertaFP/olist-analise-ecommerce/releases/latest)
 
 ---
 
